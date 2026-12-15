@@ -1,0 +1,404 @@
+[
+  {
+    "id": "slot-2026-12-10-1700",
+    "date": "2026-12-10",
+    "time": "17:00",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-10-1800",
+    "date": "2026-12-10",
+    "time": "18:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-10-1900",
+    "date": "2026-12-10",
+    "time": "19:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-11-0900",
+    "date": "2026-12-11",
+    "time": "09:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-11-1030",
+    "date": "2026-12-11",
+    "time": "10:30",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-11-1130",
+    "date": "2026-12-11",
+    "time": "11:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-11-1400",
+    "date": "2026-12-11",
+    "time": "14:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-11-1530",
+    "date": "2026-12-11",
+    "time": "15:30",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-11-1700",
+    "date": "2026-12-11",
+    "time": "17:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-12-0900",
+    "date": "2026-12-12",
+    "time": "09:00",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-12-1030",
+    "date": "2026-12-12",
+    "time": "10:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-12-1130",
+    "date": "2026-12-12",
+    "time": "11:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-12-1330",
+    "date": "2026-12-12",
+    "time": "13:30",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-12-1500",
+    "date": "2026-12-12",
+    "time": "15:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-14-0900",
+    "date": "2026-12-14",
+    "time": "09:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-14-1030",
+    "date": "2026-12-14",
+    "time": "10:30",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-14-1130",
+    "date": "2026-12-14",
+    "time": "11:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-14-1400",
+    "date": "2026-12-14",
+    "time": "14:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-14-1530",
+    "date": "2026-12-14",
+    "time": "15:30",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-14-1700",
+    "date": "2026-12-14",
+    "time": "17:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-15-0900",
+    "date": "2026-12-15",
+    "time": "09:00",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-15-1130",
+    "date": "2026-12-15",
+    "time": "11:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-15-1400",
+    "date": "2026-12-15",
+    "time": "14:00",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-15-1530",
+    "date": "2026-12-15",
+    "time": "15:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-15-1700",
+    "date": "2026-12-15",
+    "time": "17:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-16-0900",
+    "date": "2026-12-16",
+    "time": "09:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-16-1130",
+    "date": "2026-12-16",
+    "time": "11:30",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-16-1400",
+    "date": "2026-12-16",
+    "time": "14:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-16-1530",
+    "date": "2026-12-16",
+    "time": "15:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-16-1700",
+    "date": "2026-12-16",
+    "time": "17:00",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-17-0900",
+    "date": "2026-12-17",
+    "time": "09:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-17-1030",
+    "date": "2026-12-17",
+    "time": "10:30",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-17-1130",
+    "date": "2026-12-17",
+    "time": "11:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-17-1400",
+    "date": "2026-12-17",
+    "time": "14:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-17-1530",
+    "date": "2026-12-17",
+    "time": "15:30",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-17-1700",
+    "date": "2026-12-17",
+    "time": "17:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-17-1800",
+    "date": "2026-12-17",
+    "time": "18:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-17-1900",
+    "date": "2026-12-17",
+    "time": "19:00",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-18-0900",
+    "date": "2026-12-18",
+    "time": "09:00",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-18-1030",
+    "date": "2026-12-18",
+    "time": "10:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-18-1130",
+    "date": "2026-12-18",
+    "time": "11:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-18-1400",
+    "date": "2026-12-18",
+    "time": "14:00",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-18-1530",
+    "date": "2026-12-18",
+    "time": "15:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-18-1700",
+    "date": "2026-12-18",
+    "time": "17:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-19-0900",
+    "date": "2026-12-19",
+    "time": "09:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-19-1030",
+    "date": "2026-12-19",
+    "time": "10:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-19-1130",
+    "date": "2026-12-19",
+    "time": "11:30",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-19-1330",
+    "date": "2026-12-19",
+    "time": "13:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-19-1500",
+    "date": "2026-12-19",
+    "time": "15:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-21-0900",
+    "date": "2026-12-21",
+    "time": "09:00",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-21-1030",
+    "date": "2026-12-21",
+    "time": "10:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-21-1130",
+    "date": "2026-12-21",
+    "time": "11:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-21-1400",
+    "date": "2026-12-21",
+    "time": "14:00",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-21-1530",
+    "date": "2026-12-21",
+    "time": "15:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-21-1700",
+    "date": "2026-12-21",
+    "time": "17:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-22-0900",
+    "date": "2026-12-22",
+    "time": "09:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-22-1030",
+    "date": "2026-12-22",
+    "time": "10:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-22-1130",
+    "date": "2026-12-22",
+    "time": "11:30",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-22-1400",
+    "date": "2026-12-22",
+    "time": "14:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-22-1530",
+    "date": "2026-12-22",
+    "time": "15:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-22-1700",
+    "date": "2026-12-22",
+    "time": "17:00",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-23-0900",
+    "date": "2026-12-23",
+    "time": "09:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-23-1030",
+    "date": "2026-12-23",
+    "time": "10:30",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-23-1130",
+    "date": "2026-12-23",
+    "time": "11:30",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-23-1400",
+    "date": "2026-12-23",
+    "time": "14:00",
+    "type": "eye exam"
+  },
+  {
+    "id": "slot-2026-12-23-1530",
+    "date": "2026-12-23",
+    "time": "15:30",
+    "type": "contact lens fitting"
+  },
+  {
+    "id": "slot-2026-12-23-1700",
+    "date": "2026-12-23",
+    "time": "17:00",
+    "type": "eye exam"
+  }
+]
