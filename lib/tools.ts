@@ -1,27 +1,15 @@
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { cosineSimilarity, embed, tool } from "ai";
 import { google } from "@ai-sdk/google";
 import { z } from "zod";
+import { bookSlot, DbError, listAvailableSlots } from "@/lib/db";
 
 type IndexedChunk = {
   id: string;
   source: string;
   text: string;
   embedding: number[];
-};
-
-type Slot = {
-  id: string;
-  date: string;
-  time: string;
-  type: "eye exam" | "contact lens fitting";
-};
-
-type Booking = Slot & {
-  customerName: string;
-  phone: string;
-  bookedAt: string;
 };
 
 const TOP_K = 3;
@@ -44,28 +32,10 @@ async function readJson<T>(name: string, label: string): Promise<T> {
   }
 }
 
-async function writeJson(name: string, label: string, value: unknown) {
-  try {
-    await writeFile(dataFile(name), JSON.stringify(value, null, 2) + "\n");
-  } catch (cause) {
-    throw new ToolError(`The ${label} file could not be saved.`, { cause });
-  }
-}
-
 // Log the full error for us, and give the model a short message instead of crashing.
 function errorMessage(err: unknown, fallback: string) {
   console.error("[tools]", err);
-  return err instanceof ToolError ? err.message : fallback;
-}
-
-// Run bookings one at a time, so two requests can't both take the same slot.
-// This only works while the app runs as a single server process.
-let bookingQueue: Promise<unknown> = Promise.resolve();
-
-function oneAtATime<T>(job: () => Promise<T>): Promise<T> {
-  const result = bookingQueue.then(job);
-  bookingQueue = result.catch(() => {});
-  return result;
+  return err instanceof ToolError || err instanceof DbError ? err.message : fallback;
 }
 
 export const searchDocs = tool({
@@ -103,11 +73,10 @@ export const checkAvailability = tool({
     try {
       // Temporary: set BREAK_SLOTS=true to test how the agent handles a failure.
       if (process.env.BREAK_SLOTS === "true") {
-        throw new ToolError("The slots file could not be read.");
+        throw new DbError("The slots could not be read.");
       }
 
-      const slots = await readJson<Slot[]>("slots.json", "slots");
-      const free = slots.filter((s) => s.date === date && s.type === type);
+      const free = await listAvailableSlots(date, type);
 
       if (free.length === 0) {
         return {
@@ -149,37 +118,17 @@ export const bookAppointment = tool({
       };
     }
 
-    return oneAtATime(async () => {
-      try {
-        const slots = await readJson<Slot[]>("slots.json", "slots");
-        const bookings = await readJson<Booking[]>("bookings.json", "bookings");
-
-        const slot = slots.find((s) => s.id === slotId);
-        if (!slot || bookings.some((b) => b.id === slotId)) {
-          return { success: false as const, error: "That slot is not available." };
-        }
-
-        const booking: Booking = { ...slot, customerName, phone, bookedAt: new Date().toISOString() };
-
-        // Save the booking first: if the second write fails, the check above
-        // still stops the slot from being booked twice.
-        await writeJson("bookings.json", "bookings", [...bookings, booking]);
-
-        try {
-          await writeJson("slots.json", "slots", slots.filter((s) => s.id !== slotId));
-        } catch (err) {
-          // The booking is saved, so don't tell the customer it failed.
-          console.error("[tools]", err);
-        }
-
-        return { success: true as const, booking };
-      } catch (err) {
-        return {
-          success: false as const,
-          error: errorMessage(err, "The booking could not be made."),
-        };
-      }
-    });
+    try {
+      // The database only marks the slot booked if it is still free, then
+      // inserts the booking, so two requests can never win the same slot.
+      const booking = await bookSlot(slotId, customerName, phone);
+      return { success: true as const, booking };
+    } catch (err) {
+      return {
+        success: false as const,
+        error: errorMessage(err, "The booking could not be made."),
+      };
+    }
   },
 });
 
